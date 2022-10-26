@@ -1,5 +1,3 @@
-# API Endpoints
-
 |    Modules    |      URLs             | 
 | ------------- | -------------         |
 | Authors       |     /authors/         |
