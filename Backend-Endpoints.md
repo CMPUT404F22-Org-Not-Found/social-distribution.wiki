@@ -1,4 +1,4 @@
-#### Overview of the APIs Endpoints
+**Overview of the APIs Endpoints**
 
 |    Modules    |      URLs                        |   Methods Available   |
 | ------------- |    -------------                 |    -------------      |
