@@ -1,3 +1,5 @@
+### The table below gives a general overview of the APIs Endpoints
+
 |    Modules    |      URLs                        |   Methods Available   |
 | ------------- |    -------------                 |    -------------      |
 | Authors       |     /authors/                    |GET                    |
