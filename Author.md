@@ -1,1 +1,1 @@
-Detailed Information
+## Detailed Information
