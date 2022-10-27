@@ -1,4 +1,4 @@
-### The table below gives a general overview of the APIs Endpoints
+#### Overview of the APIs Endpoints
 
 |    Modules    |      URLs                        |   Methods Available   |
 | ------------- |    -------------                 |    -------------      |
@@ -14,4 +14,9 @@
 | Like (Comments)| /authors/{AUTHOR_ID}/posts/{POST_ID}/comments/{COMMENT_ID}/likes| GET|
 | Liked | /authors/{AUTHOR_ID}/liked/ | GET|
 | Inbox | /authors/{AUTHOR_ID}/inbox/ | GET, POST, DELETE|
+
+## Detailed Endpoint Information
+
+### Authors:
+
 
