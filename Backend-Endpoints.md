@@ -83,57 +83,62 @@
 * Example Response:
 
 ```
+200 OK
 {
-   "type":"post",
-   "page": 1,
-   "size": 5,
-   "title":"A post title about a post about web dev",    
-   "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/764efa883dda1e11db47671c4a3bbd9e",
-   "source":"http://lastplaceigotthisfrom.com/posts/yyyyy",
-   "origin":"http://whereitcamefrom.com/posts/zzzzz",
-   "description":"This post discusses stuff -- brief",
-   "contentType":"text/plain",
-   "content":"Some Content",
-   "author":{
-	"type":"author",
-	"id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
-	"host":"http://127.0.0.1:5454/",
-	"displayName":"Lara Croft",
-	"url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
-	"github": "http://github.com/laracroft",
-	"profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
-   },
-   "categories":["web","tutorial"],
-   "count": 1023,
-   "comments":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/de305d54-75b4-431b-adb2-eb6b9e546013/comments",
-   "commentsSrc":{
-        "type":"comments",
-        "page":1,
-        "size":5,      
-        "post":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/764efa883dda1e11db47671c4a3bbd9e",  
-        "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/de305d54-75b4-431b-adb2-eb6b9e546013/comments",
-        "comments":[
-            {
-		  "type":"comment",
-                  "author":{
-                      "type":"author",
-                      "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
-                      "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
-                      "host":"http://127.0.0.1:5454/",
-                      "displayName":"Greg Johnson",
-                      "github": "http://github.com/gjohnson",
-                      "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
-                },
-                "comment":"Sick Olde English",
-                "contentType":"text/markdown",
-                "published":"2015-03-09T13:07:04+00:00",          
-                "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/de305d54-75b4-431b-adb2-eb6b9e546013/comments/f6255bb01c648fe967714d52a89e8e9c"
-            }
-        ]
-   }
-   "published":"2015-03-09T13:07:04+00:00",
-   "visibility":"PUBLIC",
-   "Unlisted":false
+    "type": "posts",
+    "items": [
+        {
+            "id": "9bc1eb3b-33cf-4cdf-b71f-bc7810148698",
+            "type": "post",
+            "title": "First Post",
+            "source": "http://127.0.0.1:8000/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698",
+            "origin": "http://127.0.0.1:8000/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698",
+            "description": "Desc of First",
+            "contentType": "text/plain",
+            "content": "Content of First",
+            "author": {
+                "type": "author",
+                "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+                "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+                "host": "http://127.0.0.1:8000/",
+                "displayName": "sanjeev-kotha",
+                "github": null,
+                "profileImage": null
+            },
+            "categories": [
+                "Test"
+            ],
+            "comments": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698/comments",
+            "commentsSrc": {
+                "type": "comments",
+                "post": "9bc1eb3b-33cf-4cdf-b71f-bc7810148698",
+                "id": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698/comments",
+                "comments": [
+                    {
+                        "id": "f9b29700-6948-4405-99d0-25c602fa83c6",
+                        "type": "comment",
+                        "comment": "test comment",
+                        "contentType": "text/plain",
+                        "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698/comments/f9b29700-6948-4405-99d0-25c602fa83c6",
+                        "author": {
+                            "type": "author",
+                            "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+                            "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+                            "host": "http://127.0.0.1:8000/",
+                            "displayName": "sanjeev-kotha",
+                            "github": null,
+                            "profileImage": null
+                        },
+                        "published": "2022-10-27T07:37:01Z"
+                    }
+                ]
+            },
+            "published": "2022-10-27T07:35:26Z",
+            "visibility": "PUBLIC",
+            "unlisted": false,
+            "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698"
+        }
+    ]
 }
 ```
 * **POST [local]:** create a new post but generate a new id
