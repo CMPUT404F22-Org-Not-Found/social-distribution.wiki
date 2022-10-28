@@ -619,7 +619,7 @@
 }
 ```
 
-## Logout
+### Logout
 * URL: /logout
 * Example Response:
 ```
