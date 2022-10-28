@@ -275,7 +275,7 @@
     "source": "http://127.0.0.1:8000/posts/151e4db1-a9bd-413a-aed2-c687e2a79f25",
     "origin": "http://127.0.0.1:8000/posts/151e4db1-a9bd-413a-aed2-c687e2a79f25",
     "description": "Updated",
-    "contentType": "[\"web\", \"tutorial\"]",
+    "contentType": "text/plain",
     "content": "This is the first post content",
     "author": {
         "type": "author",
