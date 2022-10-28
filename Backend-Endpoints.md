@@ -397,6 +397,45 @@
 }
 ```
 * **POST:**add comment to the post with POST_ID
+* Example Request:
+```
+{
+    "type": "comment", 
+    "comment": "Test comment", 
+    "author": {
+        "type": "author",
+        "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+        "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+        "host": "http://127.0.0.1:8000",
+        "displayName": "sanjeev-kotha",
+        "github": null,
+        "profileImage": null
+    },
+    "contentType": "text/plain"
+}
+```
+
+* Example Response:
+```
+201 Created
+{
+    "id": "25c49455-41d0-4e4c-a959-87aaca58eed3",
+    "type": "comment",
+    "comment": "Test comment",
+    "contentType": "text/plain",
+    "url": "http://127.0.0.1:8000/authors/e9ddddea-464c-4b91-9ff7-fda54c69125d/posts/8e384737-d5af-4836-90f8-fda9a04df59f/comments/25c49455-41d0-4e4c-a959-87aaca58eed3",
+    "author": {
+        "type": "author",
+        "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+        "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+        "host": "http://127.0.0.1:8000/",
+        "displayName": "sanjeev-kotha",
+        "github": null,
+        "profileImage": null
+    },
+    "published": "2022-10-28T08:16:09.766276Z"
+}
+```
 
 ### Likes (Post)
 * URL: /authors/{AUTHOR_ID}/posts/{POST_ID}/likes
