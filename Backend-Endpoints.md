@@ -305,6 +305,19 @@
 
 * **DELETE [local]:** remove the post whose id is POST_ID (_authenticated_)
 * **PUT [local]:** create a post where its id is POST_ID (_authenticated_)
+* Example Request
+```
+{
+    "type": "post", 
+    "title": "Second post", 
+    "description": "This is the second post", 
+    "contentType": "text/plain",
+    "content": "This is the first post content", 
+    "categories": ["web", "tutorial"], 
+    "visibility":"PUBLIC", 
+    "unlisted":false
+}
+```
 
 ### Comments:
 * URL: /authors/{AUTHOR_ID}/posts/{POST_ID}/
