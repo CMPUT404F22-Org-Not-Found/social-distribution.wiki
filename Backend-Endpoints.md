@@ -141,7 +141,61 @@
     ]
 }
 ```
-* **POST [local]:** create a new post but generate a new id
+
+* **POST [local]:** create a new post but generate a new id (_authenticated_)
+* Example Request:
+
+```
+{
+    "type": "post", 
+    "title": "First post", 
+    "description": "This is the first post", 
+    "contentType": "text/plain",
+    "content": "This is the first post content", 
+    "categories": ["web", "tutorial"], 
+    "visibility":"PUBLIC", 
+    "unlisted":false
+}
+```
+* Example Response:
+
+```
+201 Created
+{
+    "id": "151e4db1-a9bd-413a-aed2-c687e2a79f25",
+    "type": "post",
+    "title": "First post",
+    "source": "http://127.0.0.1:8000/posts/151e4db1-a9bd-413a-aed2-c687e2a79f25",
+    "origin": "http://127.0.0.1:8000/posts/151e4db1-a9bd-413a-aed2-c687e2a79f25",
+    "description": "This is the first post",
+    "contentType": "text/plain",
+    "content": "This is the first post content",
+    "author": {
+        "type": "author",
+        "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+        "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+        "host": "http://127.0.0.1:8000/",
+        "displayName": "sanjeev-kotha",
+        "github": null,
+        "profileImage": null
+    },
+    "categories": [
+        "web",
+        "tutorial"
+    ],
+    "comments": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b/posts/151e4db1-a9bd-413a-aed2-c687e2a79f25/comments",
+    "commentsSrc": {
+        "type": "comments",
+        "post": "151e4db1-a9bd-413a-aed2-c687e2a79f25",
+        "id": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b/posts/151e4db1-a9bd-413a-aed2-c687e2a79f25/comments",
+        "comments": []
+    },
+    "published": "2022-10-28T07:23:00.055846Z",
+    "visibility": "PUBLIC",
+    "unlisted": false,
+    "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b/posts/151e4db1-a9bd-413a-aed2-c687e2a79f25"
+}
+```
 
 ### Single Post
 * URL: /authors/{AUTHOR_ID}/posts/{POST_ID}/
