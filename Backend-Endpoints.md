@@ -593,3 +593,35 @@
 ```
 * **POST:** [local]: send a post to the author
 * **DELETE:** clear the inbox
+
+## Access Information
+
+### Register
+* URL: /register
+* Example Response:
+```
+{
+    "username": [
+        "A user with that username already exists."
+    ],
+    "password": [
+        "This password is too common."
+    ]
+}
+```
+
+### Login
+* URL: /login
+* Example Response:
+```
+{
+   "detail": "Your username and password didn't match. Please try again."
+}
+```
+
+## Logout
+* URL: /logout
+* Example Response:
+```
+{"detail": "You have logged out successfully! Sad to see you go..."}
+```
