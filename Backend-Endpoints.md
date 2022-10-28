@@ -17,7 +17,7 @@
 
 ## Detailed Endpoint Information
 
-### Authors:
+### Authors
 
 * URL: /authors/
 * **GET** [local]: retrieve all profiles on the server (paginated)
@@ -53,7 +53,7 @@
 }
 ```
 
-### Single Author:
+### Single Author
 * URL: /authors/{AUTHOR_ID}
 * **GET** [local]: retrieve AUTHOR_ID’s profile
 
@@ -74,7 +74,7 @@
 
 ***
 
-### Posts:
+### Posts
 * URL: /authors/{AUTHOR_ID}/posts/
 * **GET** [local]: get the recent posts from author AUTHOR_ID (paginated)
 * Optional Query Parameters:
@@ -138,7 +138,7 @@
 ```
 * **POST [local]:** create a new post but generate a new id
 
-### Single Post:
+### Single Post
 * URL: /authors/{AUTHOR_ID}/posts/{POST_ID}/
 * **GET** [local]: get the post whose id is POST_ID
 * Example Response:
@@ -157,4 +157,15 @@ test
 '''test''''
 * **POST:**add comment to the post with POST_ID
 
-### Post Like:
+### Likes (Post)
+* URL: /authors/{AUTHOR_ID}/posts/{POST_ID}/likes
+* **GET** [local]: retrieve a list of likes from other authors on AUTHOR_ID’s post POST_ID
+* Example Response:
+'''test''''
+
+### Likes (Comment)
+* URL: /authors/{AUTHOR_ID}/posts/{POST_ID}/comments/{COMMENT_ID}/likes
+* **GET** [local]: retrieve a list of likes from other authors on AUTHOR_ID’s post-POST_ID's comment-COMMENT_ID
+* Example Response:
+'''test''''
+* **POST:**add comment to the post with POST_ID
