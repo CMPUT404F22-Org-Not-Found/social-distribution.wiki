@@ -149,7 +149,58 @@
 * Example Response:
 
 ```
-test
+200 OK
+{
+    "id": "9bc1eb3b-33cf-4cdf-b71f-bc7810148698",
+    "type": "post",
+    "title": "First Post",
+    "source": "http://127.0.0.1:8000/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698",
+    "origin": "http://127.0.0.1:8000/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698",
+    "description": "Desc of First",
+    "contentType": "text/plain",
+    "content": "Content of First",
+    "author": {
+        "type": "author",
+        "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+        "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+        "host": "http://127.0.0.1:8000/",
+        "displayName": "sanjeev-kotha",
+        "github": null,
+        "profileImage": null
+    },
+    "categories": [
+        "Test"
+    ],
+    "comments": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698/comments",
+    "commentsSrc": {
+        "type": "comments",
+        "post": "9bc1eb3b-33cf-4cdf-b71f-bc7810148698",
+        "id": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698/comments",
+        "comments": [
+            {
+                "id": "f9b29700-6948-4405-99d0-25c602fa83c6",
+                "type": "comment",
+                "comment": "test comment",
+                "contentType": "text/plain",
+                "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698/comments/f9b29700-6948-4405-99d0-25c602fa83c6",
+                "author": {
+                    "type": "author",
+                    "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+                    "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+                    "host": "http://127.0.0.1:8000/",
+                    "displayName": "sanjeev-kotha",
+                    "github": null,
+                    "profileImage": null
+                },
+                "published": "2022-10-27T07:37:01Z"
+            }
+        ]
+    },
+    "published": "2022-10-27T07:35:26Z",
+    "visibility": "PUBLIC",
+    "unlisted": false,
+    "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698"
+}
 ```
 * **POST [local]:** update the post whose id is POST_ID (_authenticated_)
 * **DELETE [local]:** remove the post whose id is POST_ID
