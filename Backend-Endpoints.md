@@ -365,10 +365,37 @@
 ```
 
 ### Comments:
-* URL: /authors/{AUTHOR_ID}/posts/{POST_ID}/
+* URL: /authors/{AUTHOR_ID}/posts/{POST_ID}/comments
 * **GET** [local]: get the list of comments of the post whose id is POST_ID (_paginated_)
 * Example Response:
-'''test''''
+```
+200 OK
+{
+    "type": "comments",
+    "page": 1,
+    "size": 1,
+    "post": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698",
+    "comments": [
+        {
+            "id": "f9b29700-6948-4405-99d0-25c602fa83c6",
+            "type": "comment",
+            "comment": "test comment",
+            "contentType": "text/plain",
+            "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698/comments/f9b29700-6948-4405-99d0-25c602fa83c6",
+            "author": {
+                "type": "author",
+                "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+                "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+                "host": "http://127.0.0.1:8000/",
+                "displayName": "sanjeev-kotha",
+                "github": null,
+                "profileImage": null
+            },
+            "published": "2022-10-27T07:37:01Z"
+        }
+    ]
+}
+```
 * **POST:**add comment to the post with POST_ID
 
 ### Likes (Post)
