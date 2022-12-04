@@ -98,7 +98,7 @@
             "content": "Content of First",
             "author": {
                 "type": "author",
-                "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+                "id": "http://127.0.0.1:8000/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
                 "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
                 "host": "http://127.0.0.1:8000/",
                 "displayName": "sanjeev-kotha",
@@ -122,7 +122,7 @@
                         "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698/comments/f9b29700-6948-4405-99d0-25c602fa83c6",
                         "author": {
                             "type": "author",
-                            "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+                            "id": "http://127.0.0.1:8000/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
                             "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
                             "host": "http://127.0.0.1:8000/",
                             "displayName": "sanjeev-kotha",
@@ -172,7 +172,7 @@
     "content": "This is the first post content",
     "author": {
         "type": "author",
-        "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+        "id": "http://127.0.0.1:8000/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
         "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
         "host": "http://127.0.0.1:8000/",
         "displayName": "sanjeev-kotha",
@@ -215,7 +215,7 @@
     "content": "Content of First",
     "author": {
         "type": "author",
-        "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+        "id": "http://127.0.0.1:8000/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
         "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
         "host": "http://127.0.0.1:8000/",
         "displayName": "sanjeev-kotha",
@@ -232,14 +232,14 @@
         "id": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698/comments",
         "comments": [
             {
-                "id": "f9b29700-6948-4405-99d0-25c602fa83c6",
+                "id": "http://127.0.0.1:8000/f9b29700-6948-4405-99d0-25c602fa83c6",
                 "type": "comment",
                 "comment": "test comment",
                 "contentType": "text/plain",
                 "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698/comments/f9b29700-6948-4405-99d0-25c602fa83c6",
                 "author": {
                     "type": "author",
-                    "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+                    "id": "http://127.0.0.1:8000/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
                     "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
                     "host": "http://127.0.0.1:8000/",
                     "displayName": "sanjeev-kotha",
@@ -279,7 +279,7 @@
     "content": "This is the first post content",
     "author": {
         "type": "author",
-        "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+        "id": "http://127.0.0.1:8000/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
         "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
         "host": "http://127.0.0.1:8000/",
         "displayName": "sanjeev-kotha",
@@ -339,7 +339,7 @@
     "content": "This is the second post content",
     "author": {
         "type": "author",
-        "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+        "id": "http://127.0.0.1:8000/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
         "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
         "host": "http://127.0.0.1:8000/",
         "displayName": "sanjeev-kotha",
@@ -384,7 +384,7 @@
             "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b/posts/9bc1eb3b-33cf-4cdf-b71f-bc7810148698/comments/f9b29700-6948-4405-99d0-25c602fa83c6",
             "author": {
                 "type": "author",
-                "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+                "id": "http://127.0.0.1:8000/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
                 "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
                 "host": "http://127.0.0.1:8000/",
                 "displayName": "sanjeev-kotha",
@@ -404,7 +404,7 @@
     "comment": "Test comment", 
     "author": {
         "type": "author",
-        "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+        "id": "http://127.0.0.1:8000/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
         "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
         "host": "http://127.0.0.1:8000",
         "displayName": "sanjeev-kotha",
@@ -426,7 +426,7 @@
     "url": "http://127.0.0.1:8000/authors/e9ddddea-464c-4b91-9ff7-fda54c69125d/posts/8e384737-d5af-4836-90f8-fda9a04df59f/comments/25c49455-41d0-4e4c-a959-87aaca58eed3",
     "author": {
         "type": "author",
-        "id": "aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
+        "id": "http://127.0.0.1:8000/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
         "url": "http://127.0.0.1:8000/authors/aec4ad5c-103c-4a53-8d3d-f4ab84c9d83b",
         "host": "http://127.0.0.1:8000/",
         "displayName": "sanjeev-kotha",
@@ -460,7 +460,7 @@
     "items": [
         {
             "type": "author",
-            "id": "8306e579-e97e-4ea9-b2df-369eac2cc8cc",
+            "id": "http://127.0.0.1:8000/8306e579-e97e-4ea9-b2df-369eac2cc8cc",
             "url": "http://127.0.0.1:5454/authors/8306e579-e97e-4ea9-b2df-369eac2cc8cc",
             "host": http://127.0.0.1:5454/,
             "displayName": "TestAuthor3",
@@ -478,7 +478,7 @@
 ```
 {
     "type": "follower",
-    "id": "8306e579-e97e-4ea9-b2df-369eac2cc8cc",
+    "id": "http://127.0.0.1:8000/8306e579-e97e-4ea9-b2df-369eac2cc8cc",
     "url": "http://127.0.0.1:5454/authors/8306e579-e97e-4ea9-b2df-369eac2cc8cc",
     "host": http://127.0.0.1:5454/,
     "displayName": "TestAuthor3",
